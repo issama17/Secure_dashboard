@@ -1,0 +1,25 @@
+# Dependencies
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Logs and runtime
+*.log
+.eslintcache
+
+# OS files
+.DS_Store
+Thumbs.db
